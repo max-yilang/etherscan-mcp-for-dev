@@ -53,12 +53,6 @@ export const SUPPORTED_CHAINS = {
   "bittorrent chain mainnet": 199,
   "bittorrent chain testnet": 1028,
 
-  // Blast
-  blast: 81457,
-  "blast mainnet": 81457,
-  "blast sepolia": 168587773,
-  "blast sepolia testnet": 168587773,
-
   // BNB Smart Chain
   bnb: 56,
   bsc: 56,
